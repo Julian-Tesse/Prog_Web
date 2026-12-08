@@ -1,0 +1,19 @@
+body.tema-escuro{
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.tema-escuro .bg-light{
+    background-color: #1e1e1e !important;
+    color: #e0e0e0; 
+}
+
+.contador-animado{
+    animation: pulseG 0.3s ease;
+}
+
+@keyframes pulseG{
+    0% {transform:scale(1);}
+    50% {transform: scale(1.2); color: darkgreen;}
+    100% {transform: scale(1);}
+}
